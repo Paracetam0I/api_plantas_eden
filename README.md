@@ -23,8 +23,8 @@ Es un superusuario que ya viene creado en `db.sqlite3` (sirve para la API y para
 ## Instalación
 
 ```bash
-git clone https://github.com/Paracetam0I/API-Plantas-Eden.git
-cd API-Plantas-Eden
+git clone https://github.com/Paracetam0I/api_plantas_eden.git
+cd api_plantas_eden
 pip install -r requirements.txt
 ```
 
