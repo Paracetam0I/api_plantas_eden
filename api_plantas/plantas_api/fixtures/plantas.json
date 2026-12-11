@@ -1,0 +1,142 @@
+[
+  {
+    "model": "plantas_api.planta",
+    "pk": 1,
+    "fields": {
+      "nombre": "Monstera",
+      "categoria": "interior",
+      "descripcion": "Hojas grandes perforadas; luz indirecta y riego moderado.",
+      "precio": 18990,
+      "stock": 12,
+      "disponible": true,
+      "creado": "2026-12-10T12:00:00-03:00",
+      "actualizado": "2026-12-10T12:00:00-03:00"
+    }
+  },
+  {
+    "model": "plantas_api.planta",
+    "pk": 2,
+    "fields": {
+      "nombre": "Cinta",
+      "categoria": "interior",
+      "descripcion": "Muy resistente, purifica el aire y se adapta a poca luz.",
+      "precio": 6990,
+      "stock": 25,
+      "disponible": true,
+      "creado": "2026-12-10T12:00:00-03:00",
+      "actualizado": "2026-12-10T12:00:00-03:00"
+    }
+  },
+  {
+    "model": "plantas_api.planta",
+    "pk": 3,
+    "fields": {
+      "nombre": "Helecho Boston",
+      "categoria": "interior",
+      "descripcion": "Ama la humedad; ideal para baños y cocinas luminosas.",
+      "precio": 9990,
+      "stock": 8,
+      "disponible": true,
+      "creado": "2026-12-10T12:00:00-03:00",
+      "actualizado": "2026-12-10T12:00:00-03:00"
+    }
+  },
+  {
+    "model": "plantas_api.planta",
+    "pk": 4,
+    "fields": {
+      "nombre": "Hortensia",
+      "categoria": "exterior",
+      "descripcion": "Floración abundante en semisombra; suelo ácido.",
+      "precio": 12990,
+      "stock": 10,
+      "disponible": true,
+      "creado": "2026-12-10T12:00:00-03:00",
+      "actualizado": "2026-12-10T12:00:00-03:00"
+    }
+  },
+  {
+    "model": "plantas_api.planta",
+    "pk": 5,
+    "fields": {
+      "nombre": "Lavanda",
+      "categoria": "exterior",
+      "descripcion": "Aromática, atrae polinizadores y tolera la sequía.",
+      "precio": 5990,
+      "stock": 30,
+      "disponible": true,
+      "creado": "2026-12-10T12:00:00-03:00",
+      "actualizado": "2026-12-10T12:00:00-03:00"
+    }
+  },
+  {
+    "model": "plantas_api.planta",
+    "pk": 6,
+    "fields": {
+      "nombre": "Romero",
+      "categoria": "exterior",
+      "descripcion": "Aromática de pleno sol, perfecta para huertos.",
+      "precio": 4990,
+      "stock": 0,
+      "disponible": false,
+      "creado": "2026-12-10T12:00:00-03:00",
+      "actualizado": "2026-12-10T12:00:00-03:00"
+    }
+  },
+  {
+    "model": "plantas_api.planta",
+    "pk": 7,
+    "fields": {
+      "nombre": "Maceta de greda 20 cm",
+      "categoria": "maceta",
+      "descripcion": "Greda natural con orificio de drenaje.",
+      "precio": 7490,
+      "stock": 40,
+      "disponible": true,
+      "creado": "2026-12-10T12:00:00-03:00",
+      "actualizado": "2026-12-10T12:00:00-03:00"
+    }
+  },
+  {
+    "model": "plantas_api.planta",
+    "pk": 8,
+    "fields": {
+      "nombre": "Maceta autorriego 15 cm",
+      "categoria": "maceta",
+      "descripcion": "Depósito de agua para dos semanas.",
+      "precio": 8990,
+      "stock": 15,
+      "disponible": true,
+      "creado": "2026-12-10T12:00:00-03:00",
+      "actualizado": "2026-12-10T12:00:00-03:00"
+    }
+  },
+  {
+    "model": "plantas_api.planta",
+    "pk": 9,
+    "fields": {
+      "nombre": "Semillas de tomate cherry",
+      "categoria": "semilla",
+      "descripcion": "Siembra en primavera; cosecha en verano.",
+      "precio": 1990,
+      "stock": 60,
+      "disponible": true,
+      "creado": "2026-12-10T12:00:00-03:00",
+      "actualizado": "2026-12-10T12:00:00-03:00"
+    }
+  },
+  {
+    "model": "plantas_api.planta",
+    "pk": 10,
+    "fields": {
+      "nombre": "Semillas de albahaca",
+      "categoria": "semilla",
+      "descripcion": "Germina en 7 a 10 días con calor.",
+      "precio": 1490,
+      "stock": 50,
+      "disponible": true,
+      "creado": "2026-12-10T12:00:00-03:00",
+      "actualizado": "2026-12-10T12:00:00-03:00"
+    }
+  }
+]

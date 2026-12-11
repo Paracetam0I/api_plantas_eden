@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.log
+db.sqlite3-journal
+.env
+.venv/
+venv/
+.vscode/
+.idea/
+# db.sqlite3 NO se ignora: trae los productos de ejemplo y el usuario root para la evaluación.
